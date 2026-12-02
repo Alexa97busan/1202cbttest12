@@ -1,0 +1,1700 @@
+{
+  "chapter_summaries": [
+    {
+      "chapter_id": "1",
+      "title": "자동변속기",
+      "items": [
+        {
+          "text": "토크 컨버터 = 클러치·토크 증대(2~3배)·플라이휠 역할. 3요소 1단 2상, 효율 약 80%.",
+          "section_id": "1-2"
+        },
+        {
+          "text": "스테이터(원웨이 클러치): 오일 방향 전환 → 토크 증대. 회전 시작 = 클러치 포인트 → 변환비 1.",
+          "section_id": "1-2"
+        },
+        {
+          "text": "댐퍼 클러치: 엔진→프런트 커버→댐퍼 클러치→입력축, 토크 증대 없음, 약간 슬립 허용.",
+          "section_id": "1-2"
+        },
+        {
+          "text": "유성기어: 캐리어 입력=증속, 출력=감속, 고정=역전. 예) 선20·링80·캐리어100.",
+          "section_id": "1-3"
+        },
+        {
+          "text": "클러치=연결, 브레이크=고정, 원웨이=한 방향. Fr = Fn × μ. 오일펌프는 컨버터 하우징이 구동, 3~7bar.",
+          "section_id": "1-4"
+        },
+        {
+          "text": "TCU 판단 기준: 차속 + APS(TPS). 유온(NTC), 입·출력축 속도, 인히비터(P·N 시동, R 후진등).",
+          "section_id": "1-5"
+        },
+        {
+          "text": "킥다운(고→저), 리프트 풋업(저→고). 변속 시 ECM에 토크 저감 요청.",
+          "section_id": "1-5"
+        },
+        {
+          "text": "스톨: 5초 이내, 반복 시 N 1,000rpm 냉각. D·R 모두 낮음= 엔진·토크컨버터, 모두 높음=라인압·LR/B, D만 높음= 전진클러치·OWC, R만 높음=LR/B·후진클러치.",
+          "section_id": "1-6"
+        },
+        {
+          "text": "타임래그: N→D 1.2초, N→R 1.6초 이내. DTC 자연소거 200회, 강제 15초 분리. 라인압은 규정값 중간.",
+          "section_id": "1-6"
+        }
+      ]
+    },
+    {
+      "chapter_id": "2",
+      "title": "현가장치",
+      "items": [
+        {
+          "text": "스프링 위: 바운싱·피칭·롤링·요잉 / 아래: 휠 홉·트램프· 와인드업.",
+          "section_id": "2-1"
+        },
+        {
+          "text": "보행 60~70사이클/분, 120↑ 딱딱, 45↓ 멀미.",
+          "section_id": "2-1"
+        },
+        {
+          "text": "독립식: 스프링 아래 질량↓·시미↓·차고↓ / 단점 캠버 변화 ·복잡. 차축식: 단순·강함·얼라인먼트 변화↓ / 시미·승차감 ↓.",
+          "section_id": "2-2"
+        },
+        {
+          "text": "맥퍼슨(스트러트=킹핀, 엔진룸 넓음), 더블위시본(SLA: 위 짧고 아래 김), 멀티링크(5링크), 토션빔(FF 뒤).",
+          "section_id": "2-3"
+        },
+        {
+          "text": "판스프링: 스팬·닙·섀클, 판간 마찰 감쇠, 미세진동 흡수 곤란. 코일: 감쇠·횡저항 없음. 토션바: 길이·단면적. 공기: 차고 일정.",
+          "section_id": "2-4"
+        },
+        {
+          "text": "단동식(늘어날 때만), 복동식(양방향), 드가르봉(고압가스, 분해 위험). 스태빌라이저=롤 억제.",
+          "section_id": "2-5"
+        },
+        {
+          "text": "ECS: 감쇠력 가변(3단)·복합(2단+차고3단, 공기스프링)· 세미액티브(256단)·액티브(4단+4단)·AGCS(토각).",
+          "section_id": "2-6"
+        },
+        {
+          "text": "안티스쿼트(TPS·차속), 안티다이브(브레이크 SW), 안티롤 (조향각·G), 안티시프트스쿼트(인히비터), 스카이훅·프리뷰· 퍼지.",
+          "section_id": "2-6"
+        }
+      ]
+    },
+    {
+      "chapter_id": "3",
+      "title": "조향장치",
+      "items": [
+        {
+          "text": "언더스티어(덜 돎, 바깥으로), 오버스티어(더 돎, 안쪽으로).",
+          "section_id": "3-1"
+        },
+        {
+          "text": "조향축 35~50° 경사, 충격 흡수. 웜섹터(대형), 랙피니언 (승용). 기어비 = 핸들각/바퀴각.",
+          "section_id": "3-2"
+        },
+        {
+          "text": "가역(전달)·비가역(차단)·반가역.",
+          "section_id": "3-3"
+        },
+        {
+          "text": "유압 PS: 동력부(베인 펌프)·작동부(복동 실린더)·제어부 (밸브), 안전 체크 밸브(수동 조향), 단점=엔진 출력 소비.",
+          "section_id": "3-4"
+        },
+        {
+          "text": "ECPS: 60km/h 이하 약 1A → 가벼움. 기능: 차속감응· 각속도·저속경감·직진안정·롤억제·페일세이프.",
+          "section_id": "3-5"
+        },
+        {
+          "text": "MDPS: C(칼럼·저가·소음↑)·P(거의 안 씀)·R(랙·최고 조향감·고가). 토크센서+차속 → 모터, 회전각센서로 3상 위상. 엔진 정지에도 보조.",
+          "section_id": "3-6"
+        },
+        {
+          "text": "캠버(정면), 캐스터(측면·직진복원), 킹핀경사각, 토인 (타이로드로 조정·편마모 방지). 애커먼: 안쪽 조향각 큼. R = L/sinα + r.",
+          "section_id": "3-7"
+        },
+        {
+          "text": "핸들 유격 지름의 12.5% 이내. 최대 조향각 33~40°. 타이로드엔드 교환 후 토인 조정.",
+          "section_id": "3-8"
+        }
+      ]
+    },
+    {
+      "chapter_id": "4",
+      "title": "제동장치",
+      "items": [
+        {
+          "text": "파스칼의 원리, 탠덤 마스터 실린더(2계통), 진공 배력(부압 −대기압).",
+          "section_id": "4-2"
+        },
+        {
+          "text": "드럼: 자기작동·방열 불량·페이드. 디스크: 방열 양호· 자기작동 없음·패드 마모 빠름. 피스톤 실=유압 유지+간극 자동조정. 패드 2mm 경고. §4-3, 4-4 베이퍼록=오일 기포, 페이드=마찰계수 저하.",
+          "section_id": "4-4"
+        },
+        {
+          "text": "DOT3 205/140, DOT4 230/155(글리콜), DOT5 260/180(실리콘). DOT4 차에 DOT3 금지, DOT5 혼합 금지.",
+          "section_id": "4-5"
+        },
+        {
+          "text": "공기빼기: 먼 바퀴부터, 교재 RR→FL→RL→FR, ABS는 HCU 모드.",
+          "section_id": "4-5"
+        },
+        {
+          "text": "EPB: 당김 작동 / IG ON+페달+누름 해제. DBF(>1kph, 당기는 동안), DAR(도어·벨트·후드·트렁크), 오토홀드. §4- 6 ABS: 슬립률 10~15% 최대 μ. 목적=방향안정·조향능력· 제동거리. 패시브(아날로그)/액티브(홀·디지털).",
+          "section_id": "4-7"
+        },
+        {
+          "text": "밸브표: 평상(IV열·OV닫), 감압(IV닫·OV열·펌프), 유지(IV닫 ·OV닫), 증압(IV열·OV닫).",
+          "section_id": "4-7"
+        },
+        {
+          "text": "EBD(뒤 잠김 방지), TCS(구동슬립), ESC(언더→안쪽 뒤, 오버→바깥 앞), PBA(7km/h·20bar→150bar), VSM(30/15km/h), HAC(8%·2초·D/R), DBC(40/35km/h·AT 8km/h).",
+          "section_id": "4-8"
+        },
+        {
+          "text": "검사: 총합 50%, 앞축 50%, 뒤축 20%, 좌우차 8%, 주차 20%.",
+          "section_id": "4-9"
+        }
+      ]
+    },
+    {
+      "chapter_id": "5",
+      "title": "디젤 전자제어",
+      "items": [
+        {
+          "text": "세탄가(착화성)↑ → 착화지연↓·시동성↑. 파라핀은 세탄가↑, 방향족은 PM↑. 황 → SO₂.",
+          "section_id": "5-1"
+        },
+        {
+          "text": "연료 흐름: 탱크 → 저압펌프 → 필터 → 고압펌프 → 레일 → 인젝터 → (리턴) 탱크.",
+          "section_id": "5-2"
+        },
+        {
+          "text": "필터 히팅: −3±3℃ 이하 ON, 5±3℃ OFF. 경유 약 −4℃ 이하 왁스.",
+          "section_id": "5-2"
+        },
+        {
+          "text": "레일압: 일반 250~1,000bar, 최대 1,350→2,000bar. 압력조절밸브 NO형: IMV는 열수록, PRV는 닫을수록 압력 ↑.",
+          "section_id": "5-2"
+        },
+        {
+          "text": "BPS: 대기압 이상 측정, 공회전 ≈100kPa, VGT 제어. WTS 고장: 주행 80℃·크랭킹 −10℃ 간주. 냉각팬 95℃/115℃.",
+          "section_id": "5-3"
+        },
+        {
+          "text": "디젤 AFS 주기능 = EGR 피드백. CMPS 캠 1회전 1펄스 → 분사 순서.",
+          "section_id": "5-3"
+        },
+        {
+          "text": "광대역 람다: 희박 (+)펌핑 전류, 농후 (−) 회수, λ1에서 0. 적정 450~600℃.",
+          "section_id": "5-3"
+        },
+        {
+          "text": "DPF 차압↑ = 막힘. 재생: 사후 분사 2회 → 약 600℃.",
+          "section_id": "5-6"
+        },
+        {
+          "text": "분사: 파일럿(소음·노크↓) → 주(출력) → 사후(배기온 ↑·DPF·LNT). 피에조 최대 1,800bar.",
+          "section_id": "5-4"
+        },
+        {
+          "text": "예비 분사 중단: 3,000rpm↑, 연료압 100bar↓, 분사량 부족 등. 사후 분사 중단: AFS·람다·EGR 고장.",
+          "section_id": "5-4"
+        },
+        {
+          "text": "ACV: 시동 OFF 진동방지·EGR 유도·DPF 재생. 와류밸브: 저부하 닫힘(와류↑·EGR↑).",
+          "section_id": "5-5"
+        },
+        {
+          "text": "백리크: 다른 인젝터의 2배 이상 → 불량. 매연: 4초 이내 급가속, 3회 평균, 최대 5회, VIN 10번째=연식, 2016.9 이후 10%.",
+          "section_id": "5-7"
+        }
+      ]
+    },
+    {
+      "chapter_id": "6",
+      "title": "가솔린 전자제어",
+      "items": [
+        {
+          "text": "이론 공연비 14.7:1(질량비) = λ1. λ<1 농후(CO·HC↑), λ>1 희박. NOx는 약간 희박에서 최대.",
+          "section_id": "6-1"
+        },
+        {
+          "text": "전자제어 3요소: 입력(센서)·제어(ECU)·출력(액추에이터). 센서 전원 5±0.2V.",
+          "section_id": "0-1"
+        },
+        {
+          "text": "AFS(핫필름): 필터 뒤·스로틀 앞, 질량 유량 직접 측정 → 대기압 센서 불필요. 기본 분사량의 주신호. 오염 시 과소측정 → 희박 → 연료보정(+).",
+          "section_id": "6-3"
+        },
+        {
+          "text": "MAP: 흡기다기관 절대압(피에조) + 회전수로 간접 계측. 공회전 저전압, 가속 시 상승.",
+          "section_id": "6-3"
+        },
+        {
+          "text": "CKPS: 60−2 톤휠, 1돌기 6°, 0.75° 분해능. 홀(디지털, 전원 필요)/마그네틱(아날로그, 회전↑ 진폭↑). 없으면 시동 불가.",
+          "section_id": "6-4"
+        },
+        {
+          "text": "CMPS: 캠 1회전(크랭크 2회전)당 기준 → 실린더 판별 → 순차 분사·독립 점화.",
+          "section_id": "6-4"
+        },
+        {
+          "text": "APS1·APS2(APS2 = APS1의 1/2), ETC가 ISA 대체, TPS1·TPS2 피드백.",
+          "section_id": "6-5"
+        },
+        {
+          "text": "NTC: WTS·ATS·FTS·유온·핀서모·실내·외기. PTC: 히터.",
+          "section_id": "6-6"
+        },
+        {
+          "text": "O₂(지르코니아): 자체 기전력, 농후 0.9V·희박 0.1V·기준 0.45V. 티타니아는 5V 전원·저항 변화. 앞=피드백, 뒤= 촉매 감시. 히터 내장(개회로 단축).",
+          "section_id": "6-7"
+        },
+        {
+          "text": "노크 센서(압전) → 점화 지각. 점화 1차 300~400V, 2차 30~40kV. 드웰=1차 통전시간.",
+          "section_id": "6-10"
+        },
+        {
+          "text": "분사: 현재 동기(순차) 분사. 분사량 = AFS+CKPS 기본 → 보정 → 통전시간.",
+          "section_id": "6-9"
+        },
+        {
+          "text": "연료펌프: Key ON 2초, 크랭킹 후 50rpm 이상 계속, 시동 꺼지면 정지.",
+          "section_id": "6-11"
+        },
+        {
+          "text": "CVVT(위상·오버랩·내부 EGR), CVVL(양정), CVVD(듀레이션 1,400단계), VICS(흡기 길이).",
+          "section_id": "6-11"
+        }
+      ]
+    },
+    {
+      "chapter_id": "7",
+      "title": "배출가스",
+      "items": [
+        {
+          "text": "CO=불완전연소, HC=미연·증발, NOx=고온연소, PM= 디젤. 광화학 스모그(HC+NOx+햇빛), 산성비(NOx·SOx).",
+          "section_id": "7-1"
+        },
+        {
+          "text": "3대 배출원: 배기(촉매·EGR), 블로바이(PCV), 증발가스 (캐니스터·PCSV).",
+          "section_id": "7-1"
+        },
+        {
+          "text": "EGR: 연소온도↓ → NOx↓. 내부 EGR = CVVT 오버랩. 고압 EGR(배기다기관, 빠름, PM 유입) / 저압 EGR(DPF 후, 깨끗).",
+          "section_id": "7-4"
+        },
+        {
+          "text": "TWC: Pt·Pd·Rh, 산화(CO·HC)+환원(NOx), λ1에서 최대. DOC: 산화만. DPF: PM 90%↑. LNT: 흡장·농후 재생, 2,000cc 이하. SCR: 요소수→NH₃→N₂+H₂O.",
+          "section_id": "7-5"
+        },
+        {
+          "text": "OBD-I 1988 캘리포니아, OBD-II 1996 국제 표준·16핀. K-OBD 2005~, 2007 이후 증발가스 누설 진단.",
+          "section_id": "7-6"
+        },
+        {
+          "text": "DTC: P/B/C/U · 0 표준/1 제조사 · 3번째 3=점화·실화.",
+          "section_id": "7-6"
+        },
+        {
+          "text": "EURO 3 OBD, EURO 5 DPF, EURO 6 SCR.",
+          "section_id": "7-7"
+        },
+        {
+          "text": "가솔린 2006년 이후: CO 1.0%·HC 120ppm. 프로브 30cm↑, 10초↑, 재측정 3분 공전.",
+          "section_id": "7-7"
+        },
+        {
+          "text": "정기검사: 공회전, 비사업용 승용 2년(최초 4년). 종합검사: 공회전+부하. 사이드슬립 ±5mm.",
+          "section_id": "7-7"
+        }
+      ]
+    },
+    {
+      "chapter_id": "8",
+      "title": "냉·난방",
+      "items": [
+        {
+          "text": "도어 3개: 내외기·온도(에어믹스)·풍향(모드).",
+          "section_id": "8-1"
+        },
+        {
+          "text": "난방: 온수식(90℃↑), 연소식(외기 3℃↓ 작동·냉각수 125℃↑ 차단), PTC(시동 시만, 15초 간격 릴레이), 히트펌프(냉매 역순환).",
+          "section_id": "8-2"
+        },
+        {
+          "text": "사이클: 압축(고온고압 기체) → 응축(액화, 라디에이터 앞) → 건조 → 팽창(교축) → 증발(흡열).",
+          "section_id": "8-3"
+        },
+        {
+          "text": "TXV: 리시버드라이어=고압측. CCOT: 오리피스 +어큐뮬레이터=저압측.",
+          "section_id": "8-3"
+        },
+        {
+          "text": "압축기: 마그네틱 클러치, PRV, 가변용량 ECV, 전동식(EV).",
+          "section_id": "8-4"
+        },
+        {
+          "text": "핀서모: 약 0.5~1℃ 이하 OFF, 3~4℃ ON(결빙 방지). 일사: 광기전성·전원 불필요·0.8V·자기진단 불가.",
+          "section_id": "8-5"
+        },
+        {
+          "text": "트리플: 저압 2.1 ON/2.0 OFF, 고압 32 OFF/26 ON, 미들 15.5 ON/11.5 OFF → 팬 고속. APT 정상 약 2.5V(0.5~4.5V). AQS 35초·5V(오염)·20초 유지. 습도↑ 주파수↓.",
+          "section_id": "8-5"
+        },
+        {
+          "text": "파워TR(NPN), MOSFET(손실↓·무단), 내외기 액추에이터 =극성 전환.",
+          "section_id": "8-6"
+        },
+        {
+          "text": "R-12(염소·오존파괴), R-134a(GWP 1,430), R- 1234yf(GWP 4·미세 가연성). 대기 방출 금지. 교환: 회수 → 진공 → 신유 → 충전.",
+          "section_id": "8-7"
+        },
+        {
+          "text": "압력 측정 2,000rpm·최저 온도·블로워 최대. 둘 다 낮음= 냉매 부족, 둘 다 높음=과충전·응축 불량·공기, 저압↑고압 ↓=압축기.",
+          "section_id": "8-7"
+        },
+        {
+          "text": "자기진단 AUTO+AMB 4회. 클러치 간극 0.35~0.62mm. 성능 시험 흡입 25~35℃·1,500~2,000rpm·고압 14~17kgf/cm².",
+          "section_id": "8-8"
+        }
+      ]
+    },
+    {
+      "chapter_id": "9",
+      "title": "편의장치",
+      "items": [
+        {
+          "text": "와이퍼 Low/High=다른 브러시, 파킹=콘택트 링. 와셔 0.16~0.56초 → Low 1회, 0.56초↑ → 연속 후 3초 뒤 OFF.",
+          "section_id": "9-1"
+        },
+        {
+          "text": "레인센서: 적외선 전반사 감소량. 통합형=강우·조도·일조. 간헐=0.5~5초 휴지 2회↑. 워셔액 무반응, Smear·Dirt 무동작.",
+          "section_id": "9-2"
+        },
+        {
+          "text": "터널: 진입 즉시 점등, 진출 5초 후 소등. 센서 불량=상시 점등.",
+          "section_id": "9-2"
+        },
+        {
+          "text": "세이프티 윈도우: 100N, 4~250mm→B필러 300mm 반전, 250mm↑→50mm, 패닉 25mm, 5초↑ 매뉴얼, 4mm 이하 미검출, IG2·30초, 홀센서 2개, 초기화.",
+          "section_id": "9-3"
+        },
+        {
+          "text": "오토라이트 CdS: 밝으면 저항↓, 출력 50lux 1.42V·150lux 3.84V.",
+          "section_id": "9-4"
+        },
+        {
+          "text": "IBU = BCM+SMK+TPMS+이모빌라이저. 웰컴 15초, 에스코트 20분(도어 개폐 시 30초).",
+          "section_id": "9-5"
+        },
+        {
+          "text": "선간전압: 전원 0.3V 이내, 커넥터 0.1V 정상·0.2V 초과 수정, 접지 0.2V 이내. 릴레이 코일 80~110Ω. BCM DTC는 진단기로 소거.",
+          "section_id": "9-6"
+        },
+        {
+          "text": "윈도우 초기화: 완전히 닫고 0.2초 이상(약 1초) 당김. 열선: 중앙 약 6V 정상, 수리는 전도성 페인트 15분 간격 3회. §9- 7, 9-8",
+          "section_id": null
+        }
+      ]
+    },
+    {
+      "chapter_id": "10",
+      "title": "네트워크",
+      "items": [
+        {
+          "text": "장점: 경량화·간소화·신뢰성·정비성. 프로토콜 = 통신 규약.",
+          "section_id": "10-1"
+        },
+        {
+          "text": "우성=0(이김), 열성=1. CAN=멀티마스터, LIN·K-line= 마스터/슬레이브.",
+          "section_id": "10-2"
+        },
+        {
+          "text": "Class A ≤10k(K-line·LIN), B 10~125k(저속 CAN), C 125k~1M(고속 CAN), D ≥1M(MOST).",
+          "section_id": "10-3"
+        },
+        {
+          "text": "K-line: ISO 9141, 12V 1선, 9.6V↑=1, 2.4V↓=0, 이모빌라이저 인증. KWP2000: 10.4kbps, 25ms 접지 wake-up.",
+          "section_id": "10-4"
+        },
+        {
+          "text": "C-CAN: ISO 11898, 1Mbps, 40m, 1선 단선 시 불량. 열성 2.5/2.5V, 우성 3.5/1.5V. 저속 CAN: 125k, 1선 통신 가능.",
+          "section_id": "10-5"
+        },
+        {
+          "text": "중재: ID 작을수록 우선, 비파괴. 프레임: SOF·ID·DLC· 데이터(8바이트)·CRC·ACK·EOF(열성 7비트).",
+          "section_id": "10-5"
+        },
+        {
+          "text": "LIN: 1선·20kbps·single master, 동기화 차단 13비트 우성. TPMS·파워윈도우.",
+          "section_id": "10-6"
+        },
+        {
+          "text": "종단 120Ω×2 → 60Ω 정상, 120Ω 주선 단선, 0Ω 단락. 측정은 IG OFF(IG ON이면 OL). 주선 단선=그룹 분리, 지선 단선=해당 제어기만, 단락=전체 불량. §10-7, 10-8 DTC: bus off(스스로 이탈, 주로 과거 고장)·time out(메시지 미수신)·통신 불량(진단기 불통). 파형 설정 4V·100㎲, C-CAN 1비트 2㎲ → 프레임 시간으로 판단. §10-8, 10-9",
+          "section_id": null
+        }
+      ]
+    }
+  ],
+  "key_numbers": [
+    {
+      "category": "자동변속기",
+      "item": "토크 변환비 / 효율",
+      "value": "2~3 : 1 / 약 80%"
+    },
+    {
+      "category": "자동변속기",
+      "item": "오일펌프 압력",
+      "value": "약 3~7bar"
+    },
+    {
+      "category": "자동변속기",
+      "item": "스톨 테스트",
+      "value": "5초 이내, 반복 시 N 1,000rpm 냉각"
+    },
+    {
+      "category": "자동변속기",
+      "item": "타임래그",
+      "value": "N→D 1.2초, N→R 1.6초 이내"
+    },
+    {
+      "category": "자동변속기",
+      "item": "DTC 소거",
+      "value": "자연 200회 강제 배터리·백업퓨즈 15초 이상"
+    },
+    {
+      "category": "자동변속기",
+      "item": "정상 판정 예",
+      "value": "TCC 슬립 < 5rpm 입력−(출력×기어비) ≤ 200rpm"
+    },
+    {
+      "category": "현가",
+      "item": "승차감 진동수",
+      "value": "보행 60~70 120↑ 딱딱 45↓ 멀미 (사이클/분)"
+    },
+    {
+      "category": "현가",
+      "item": "ECS 단계",
+      "value": "가변 3단 / 복합 2+3단 / 세미액티브 256단 / 액티브 4+4단"
+    },
+    {
+      "category": "현가",
+      "item": "멀티링크",
+      "value": "보통 5링크"
+    },
+    {
+      "category": "조향",
+      "item": "조향축 경사",
+      "value": "35~50°"
+    },
+    {
+      "category": "조향",
+      "item": "핸들 유격",
+      "value": "지름의 12.5% 이내 (360mm → 45mm)"
+    },
+    {
+      "category": "조향",
+      "item": "최대 조향각",
+      "value": "일반적으로 33~40°"
+    },
+    {
+      "category": "조향",
+      "item": "ECPS 저속 전류",
+      "value": "60km/h 이하 약 1A"
+    },
+    {
+      "category": "조향",
+      "item": "ABS 제동거리 단축",
+      "value": "일반도로 10~15%, 젖은 도로 25~40%"
+    },
+    {
+      "category": "조향",
+      "item": "패드",
+      "value": "신품 약 10mm, 2mm에서 경고음"
+    },
+    {
+      "category": "조향",
+      "item": "DOT 비등점(건식/습식)",
+      "value": "3: 205/140 4: 230/155 5: 260/180 Class6: 250/165 ℃"
+    },
+    {
+      "category": "조향",
+      "item": "PBA",
+      "value": "7km/h↑ 20bar↑에서 0.001초에 0.7bar → 150bar↑"
+    },
+    {
+      "category": "조향",
+      "item": "HAC / DBC",
+      "value": "8%(4.6°)·2초 / 40km/h 이하 35km/h 이하 작동 AT 8·MT 12km/h"
+    },
+    {
+      "category": "조향",
+      "item": "VSM / EPB DBF",
+      "value": "30km/h(스플릿-μ)·15km/h(언더스티어) / 차속 > 1kph"
+    },
+    {
+      "category": "조향",
+      "item": "제동력 검사",
+      "value": "총합 50%↑ 앞축 50%↑ 뒤축 20%↑ 좌우차 8% 이내 주차 20%↑"
+    },
+    {
+      "category": "조향",
+      "item": "피에조 인젝터",
+      "value": "최대 1,800bar"
+    },
+    {
+      "category": "조향",
+      "item": "연료 히팅",
+      "value": "−3±3℃ ON / 5±3℃ OFF (경유 왁스 약 −4℃)"
+    },
+    {
+      "category": "조향",
+      "item": "WTS 페일세이프 / 냉각팬",
+      "value": "80℃·크랭킹 −10℃ / 저속 95℃·고속 115℃"
+    },
+    {
+      "category": "조향",
+      "item": "BPS 공회전",
+      "value": "약 100kPa(1bar)"
+    },
+    {
+      "category": "조향",
+      "item": "람다센서 적정 온도",
+      "value": "450~600℃"
+    },
+    {
+      "category": "조향",
+      "item": "예비 분사 중단",
+      "value": "3,000rpm 이상 연료압 100bar 이하"
+    },
+    {
+      "category": "조향",
+      "item": "DPF 재생 온도",
+      "value": "약 600℃ (사후 분사 2회)"
+    },
+    {
+      "category": "조향",
+      "item": "백리크 / 매연",
+      "value": "2배 이상 불량 / 4초 이내 급가속 3회 평균(최대 5회, 차이 5%) 2016.9 이후 10%"
+    },
+    {
+      "category": "가솔린",
+      "item": "이론 공연비",
+      "value": "14.7 : 1 (λ=1)"
+    },
+    {
+      "category": "가솔린",
+      "item": "센서 전원",
+      "value": "5±0.2V (디지털 5V/12V)"
+    },
+    {
+      "category": "가솔린",
+      "item": "CKPS 톤휠",
+      "value": "60−2, 1돌기 6°, 분해능 0.75°"
+    },
+    {
+      "category": "가솔린",
+      "item": "O₂(지르코니아)",
+      "value": "농후 0.9V / 희박 0.1V / 기준 0.45V"
+    },
+    {
+      "category": "가솔린",
+      "item": "점화 전압",
+      "value": "1차 300~400V / 2차 30,000~40,000V"
+    },
+    {
+      "category": "가솔린",
+      "item": "연료펌프",
+      "value": "Key ON 2초, 50rpm 이상 계속 구동"
+    },
+    {
+      "category": "가솔린",
+      "item": "FTPS / CVVD",
+      "value": "대기압 2.5V / 1,400단계 4.5%/1,200ppm)"
+    },
+    {
+      "category": "가솔린",
+      "item": "검사 프로브",
+      "value": "30cm 이상 삽입 10초 이상 재측정 전 3분 공전"
+    },
+    {
+      "category": "가솔린",
+      "item": "DPF 효율 / SCR 효율 / LNT",
+      "value": "90% 이상 / 80~90% 이상 / 2,000cc 이하"
+    },
+    {
+      "category": "가솔린",
+      "item": "OBD",
+      "value": "OBD-I 1988 OBD-II 1996(16핀) K-OBD 2005 증발가스 진단 2007"
+    },
+    {
+      "category": "가솔린",
+      "item": "검사 유효기간",
+      "value": "비사업용 승용 2년(최초 4년) 사업용 1년(최초 2년) 사이드슬립 ±5mm"
+    },
+    {
+      "category": "냉·난방",
+      "item": "온수 / 연소식",
+      "value": "90℃↑ / 외기 3℃↓ 작동 냉각수 125℃↑ 차단"
+    },
+    {
+      "category": "냉·난방",
+      "item": "PTC 릴레이",
+      "value": "15초 간격 순차"
+    },
+    {
+      "category": "냉·난방",
+      "item": "핀서모",
+      "value": "약 0.5~1℃ 이하 OFF 3~4℃ 이상 ON"
+    },
+    {
+      "category": "냉·난방",
+      "item": "트리플 스위치(kgf/cm²)",
+      "value": "저압 2.1 ON/2.0 OFF 고압 32 OFF/26 ON 미들 15.5"
+    },
+    {
+      "category": "냉·난방",
+      "item": "APT / 일사 / AQS",
+      "value": "2.5V / 0.8V / 35초 워밍업·5V 오염·20초 유지"
+    },
+    {
+      "category": "냉·난방",
+      "item": "냉매 GWP",
+      "value": "R-134a 1,430 R-1234yf 4 (EU 2017~ GWP 150 초과 금지)"
+    },
+    {
+      "category": "냉·난방",
+      "item": "성능 점검",
+      "value": "흡입 25~35℃ 1,500~2,000rpm 10분 고압 14~17kgf/cm²"
+    },
+    {
+      "category": "냉·난방",
+      "item": "레인센서",
+      "value": "간헐 0.5~5초 휴지 2회 터널 진출 5초 후 소등"
+    },
+    {
+      "category": "냉·난방",
+      "item": "세이프티 윈도우",
+      "value": "100N 4~250mm→300mm 250mm↑→50mm 패닉 25mm 5초 4mm 30초"
+    },
+    {
+      "category": "냉·난방",
+      "item": "BCM",
+      "value": "웰컴 15초, 에스코트 20분/30초"
+    },
+    {
+      "category": "냉·난방",
+      "item": "스마트키 / 조도",
+      "value": "3km/h 이하 3초마다 검색 / 50lux 1.42V 100lux 2.63V 150lux 3.84V C 125k~1M D ≥1M(bit/s)"
+    },
+    {
+      "category": "냉·난방",
+      "item": "K-line / KWP2000",
+      "value": "12V 9.6V(80%)↑=1 2.4V(20%)↓=0 / 10.4kbps 25ms 접지"
+    },
+    {
+      "category": "냉·난방",
+      "item": "C-CAN",
+      "value": "1Mbps 40m 열성 2.5V/2.5V 우성 3.5V/1.5V(차 2V)"
+    },
+    {
+      "category": "냉·난방",
+      "item": "저속 CAN / LIN / MOST",
+      "value": "125(128)kbps / 20kbps / 25Mbps"
+    },
+    {
+      "category": "냉·난방",
+      "item": "CAN 프레임",
+      "value": "데이터 최대 8바이트 EOF 열성 7비트 LIN 동기화 차단 13비트"
+    },
+    {
+      "category": "냉·난방",
+      "item": "종단 저항",
+      "value": "120Ω×2 → 60Ω(정상) 120Ω(주선 단선) 0Ω(단락)"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "가변 와류(스월) 밸브",
+      "definition": "흡기 와류 세기를 바꾸는 밸브. 저부하 닫힘(와류↑·EGR↑), 고부하 열림(충진↑).",
+      "section_ids": [
+        "5-5"
+      ]
+    },
+    {
+      "term": "가역식 조향",
+      "definition": "바퀴 움직임이 핸들로 전달되는 형식.",
+      "section_ids": [
+        "3-3"
+      ]
+    },
+    {
+      "term": "감압(덤프) 모드",
+      "definition": "ABS에서 IV 닫힘·OV 열림으로 휠 압력을 빼는 상태.",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "감쇠력",
+      "definition": "쇼크업소버가 진동을 줄이는 힘(오일 저항).",
+      "section_ids": [
+        "2-5"
+      ]
+    },
+    {
+      "term": "감온통",
+      "definition": "팽창밸브에서 증발기 출구 온도를 감지하는 부분.",
+      "section_ids": [
+        "8-4"
+      ]
+    },
+    {
+      "term": "게이트웨이",
+      "definition": "속도·프로토콜이 다른 네트워크를 잇는 중계 제어기.",
+      "section_ids": [
+        "10-7"
+      ]
+    },
+    {
+      "term": "공연비(A/F)",
+      "definition": "공기와 연료의 질량비.",
+      "section_ids": [
+        "6-1"
+      ]
+    },
+    {
+      "term": "공기과잉률(λ)",
+      "definition": "실제 공연비 ÷ 이론 공연비.",
+      "section_ids": [
+        "6-1"
+      ]
+    },
+    {
+      "term": "광대역 산소센서(LSU)",
+      "definition": "펌핑 전류로 공연비를 연속 측정하는 센서.",
+      "section_ids": [
+        "5-3"
+      ]
+    },
+    {
+      "term": "광화학 스모그",
+      "definition": "HC·NOx가 햇빛과 반응해 오존을 만드는 현상.",
+      "section_ids": [
+        "7-1"
+      ]
+    },
+    {
+      "term": "교축 작용",
+      "definition": "좁은 통로를 지나며 압력이 급강하하는 현상 (팽창밸브).",
+      "section_ids": [
+        "8-3"
+      ]
+    },
+    {
+      "term": "글로 플러그",
+      "definition": "디젤 연소실 예열 플러그.",
+      "section_ids": [
+        "5-6"
+      ]
+    },
+    {
+      "term": "기어비(조향)",
+      "definition": "핸들 회전각 ÷ 피트먼 암 회전각.",
+      "section_ids": [
+        "3-2"
+      ]
+    },
+    {
+      "term": "내부 EGR",
+      "definition": "밸브 오버랩으로 배기가스를 잔류시키는 효과 (CVVT).",
+      "section_ids": [
+        "7-4"
+      ]
+    },
+    {
+      "term": "노킹",
+      "definition": "비정상 연소로 인한 충격·소음. 노크센서가 감지, 점화 지각.",
+      "section_ids": [
+        "6-10"
+      ]
+    },
+    {
+      "term": "닙(nip)",
+      "definition": "판스프링의 짧은 판일수록 곡률을 크게 주는 것.",
+      "section_ids": [
+        "2-4"
+      ]
+    },
+    {
+      "term": "댐퍼 클러치(록업)",
+      "definition": "토크 컨버터의 펌프와 터빈을 기계적으로 직결하는 클러치.",
+      "section_ids": [
+        "1-2"
+      ]
+    },
+    {
+      "term": "더블위시본/SLA",
+      "definition": "상하 암 현가. SLA는 위 짧고 아래 긴 암.",
+      "section_ids": [
+        "2-3"
+      ]
+    },
+    {
+      "term": "동기(순차) 분사",
+      "definition": "점화 순서에 맞춰 흡입행정 초기 분사.",
+      "section_ids": [
+        "6-9"
+      ]
+    },
+    {
+      "term": "드가르봉식",
+      "definition": "고압가스 봉입 단통형 쇼크업소버.",
+      "section_ids": [
+        "2-5"
+      ]
+    },
+    {
+      "term": "드웰 시간",
+      "definition": "점화 1차 코일 통전 시간.",
+      "section_ids": [
+        "6-10"
+      ]
+    },
+    {
+      "term": "라인압",
+      "definition": "자동변속기 주 작동 유압.",
+      "section_ids": [
+        "1-4"
+      ]
+    },
+    {
+      "term": "리시버드라이어",
+      "definition": "냉매 수분·이물 제거, 고압측(TXV).",
+      "section_ids": [
+        "8-4"
+      ]
+    },
+    {
+      "term": "리프트 풋업",
+      "definition": "페달을 떼면 저단→고단 변속.",
+      "section_ids": [
+        "1-5"
+      ]
+    },
+    {
+      "term": "맥퍼슨형",
+      "definition": "스트러트가 킹핀 역할을 하는 현가.",
+      "section_ids": [
+        "2-3"
+      ]
+    },
+    {
+      "term": "매뉴얼 밸브",
+      "definition": "선택 레버와 연결되어 레인지 유로를 선택.",
+      "section_ids": [
+        "1-4"
+      ]
+    },
+    {
+      "term": "바운싱/피칭/롤링/요잉",
+      "definition": "차체의 상하/앞뒤 끄덕임/좌우 기울기/ 수평 회전.",
+      "section_ids": [
+        "2-1"
+      ]
+    },
+    {
+      "term": "백리크",
+      "definition": "인젝터 리턴 연료량. 많으면 인젝터 불량.",
+      "section_ids": [
+        "5-7"
+      ]
+    },
+    {
+      "term": "베이퍼록",
+      "definition": "브레이크액 기포 발생으로 제동 불능.",
+      "section_ids": [
+        "4-4"
+      ]
+    },
+    {
+      "term": "블로바이 가스",
+      "definition": "피스톤 링 틈새로 크랭크실에 새는 가스.",
+      "section_ids": [
+        "7-1"
+      ]
+    },
+    {
+      "term": "비가역식 조향",
+      "definition": "바퀴 움직임이 핸들로 전달되지 않는 형식.",
+      "section_ids": [
+        "3- 3"
+      ]
+    },
+    {
+      "term": "사후(포스트) 분사",
+      "definition": "주 분사 뒤 분사, 배기온↑·DPF 재생.",
+      "section_ids": [
+        "5-4"
+      ]
+    },
+    {
+      "term": "섀클",
+      "definition": "판스프링 스팬 변화를 허용하는 연결 부품.",
+      "section_ids": [
+        "2-4"
+      ]
+    },
+    {
+      "term": "세탄가",
+      "definition": "디젤 착화성 지표.",
+      "section_ids": [
+        "5-1"
+      ]
+    },
+    {
+      "term": "스카이훅 제어",
+      "definition": "차체를 하늘에 매단 듯 상하 진동을 억제하는 ECS 제어.",
+      "section_ids": [
+        "2-6"
+      ]
+    },
+    {
+      "term": "스태빌라이저",
+      "definition": "롤링을 줄이는 토션바.",
+      "section_ids": [
+        "2-5"
+      ]
+    },
+    {
+      "term": "스테이터",
+      "definition": "토크 컨버터에서 오일 방향을 바꿔 토크를 키우는 날개차.",
+      "section_ids": [
+        "1-2"
+      ]
+    },
+    {
+      "term": "스톨 테스트",
+      "definition": "D·R에서 풀스로틀 최고 rpm 측정 시험.",
+      "section_ids": [
+        "1-6"
+      ]
+    },
+    {
+      "term": "스팬",
+      "definition": "판스프링 양 스프링 아이 중심 거리.",
+      "section_ids": [
+        "2-4"
+      ]
+    },
+    {
+      "term": "슬립률",
+      "definition": "(차체속도−바퀴속도)÷차체속도×100.",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "시미",
+      "definition": "앞바퀴가 좌우로 흔들리는 진동.",
+      "section_ids": [
+        "2-2",
+        "3-4"
+      ]
+    },
+    {
+      "term": "안전 체크 밸브",
+      "definition": "유압 상실 시 수동 조향을 가능케 하는 밸브.",
+      "section_ids": [
+        "3-4"
+      ]
+    },
+    {
+      "term": "안티다이브/스쿼트",
+      "definition": "제동 시 앞 숙임/출발 시 뒤 주저앉음 억제.",
+      "section_ids": [
+        "2-6"
+      ]
+    },
+    {
+      "term": "애커먼 장토식",
+      "definition": "선회 시 안쪽 바퀴 조향각을 크게 하는 원리.",
+      "section_ids": [
+        "3-7"
+      ]
+    },
+    {
+      "term": "어큐뮬레이터",
+      "definition": "CCOT 저압측 수분·맥동 처리 장치(냉방). / ABS 저압 어큐뮬레이터(LPA).",
+      "section_ids": [
+        "8-3",
+        "4-7"
+      ]
+    },
+    {
+      "term": "언더/오버스티어",
+      "definition": "의도보다 덜/더 회전하는 현상.",
+      "section_ids": [
+        "3-1"
+      ]
+    },
+    {
+      "term": "열성/우성",
+      "definition": "통신의 1/0. 우성이 버스를 차지.",
+      "section_ids": [
+        "10-2"
+      ]
+    },
+    {
+      "term": "오리피스 튜브",
+      "definition": "CCOT 방식의 팽창 장치.",
+      "section_ids": [
+        "8-3"
+      ]
+    },
+    {
+      "term": "옥탄가",
+      "definition": "가솔린 노킹 저항 지표.",
+      "section_ids": [
+        "6-1"
+      ]
+    },
+    {
+      "term": "원웨이 클러치",
+      "definition": "한 방향으로만 회전을 허용하는 클러치.",
+      "section_ids": [
+        "1-2"
+      ]
+    },
+    {
+      "term": "유성기어",
+      "definition": "선기어·피니언·캐리어·링기어로 변속비를 만드는 장치.",
+      "section_ids": [
+        "1-3"
+      ]
+    },
+    {
+      "term": "유효 감김 수",
+      "definition": "코일 스프링에서 실제 탄성에 기여하는 감김 수.",
+      "section_ids": [
+        "2-4"
+      ]
+    },
+    {
+      "term": "인히비터 스위치",
+      "definition": "변속 레버 위치 스위치(P·N 시동, R 후진등).",
+      "section_ids": [
+        "1-5"
+      ]
+    },
+    {
+      "term": "종단 저항",
+      "definition": "CAN 주선 양 끝의 120Ω 저항.",
+      "section_ids": [
+        "10-7"
+      ]
+    },
+    {
+      "term": "주선/지선",
+      "definition": "CAN 본선/각 제어기로 갈라지는 선.",
+      "section_ids": [
+        "10-8"
+      ]
+    },
+    {
+      "term": "중재",
+      "definition": "CAN에서 동시 송신 시 ID로 우선순위를 정하는 과정.",
+      "section_ids": [
+        "10-5"
+      ]
+    },
+    {
+      "term": "차동 전압",
+      "definition": "두 선의 전압 차로 신호를 판단(CAN).",
+      "section_ids": [
+        "10-5"
+      ]
+    },
+    {
+      "term": "캐니스터",
+      "definition": "활성탄으로 연료 증발가스를 흡착하는 통.",
+      "section_ids": [
+        "7-4"
+      ]
+    },
+    {
+      "term": "캐스터/캠버/킹핀 경사각/토인",
+      "definition": "앞바퀴 정렬 요소.",
+      "section_ids": [
+        "3-7"
+      ]
+    },
+    {
+      "term": "커먼레일",
+      "definition": "고압 연료를 저장·분배하는 레일.",
+      "section_ids": [
+        "5-2"
+      ]
+    },
+    {
+      "term": "클러치 포인트",
+      "definition": "스테이터가 회전하기 시작해 토크 변환비가 1이 되는 시점.",
+      "section_ids": [
+        "1-2"
+      ]
+    },
+    {
+      "term": "클록 스프링",
+      "definition": "핸들 회전에도 에어백 배선을 연결해 주는 리본 케이블.",
+      "section_ids": [
+        "3-2"
+      ]
+    },
+    {
+      "term": "킥다운",
+      "definition": "페달을 깊게 밟아 고단→저단 강제 변속.",
+      "section_ids": [
+        "1-5"
+      ]
+    },
+    {
+      "term": "킥백",
+      "definition": "ABS 작동 중 페달 떨림(정상).",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "타임래그 테스트",
+      "definition": "N→D/R 변속 반응 시간 측정.",
+      "section_ids": [
+        "1-6"
+      ]
+    },
+    {
+      "term": "탠덤 마스터 실린더",
+      "definition": "피스톤 2개, 2계통 독립 유압.",
+      "section_ids": [
+        "4-2"
+      ]
+    },
+    {
+      "term": "토션바/토션빔",
+      "definition": "비틀림 막대 스프링/비틀림 빔 차축.",
+      "section_ids": [
+        "2-3",
+        "2-4"
+      ]
+    },
+    {
+      "term": "토크 컨버터",
+      "definition": "유체로 토크를 전달·증대하는 장치.",
+      "section_ids": [
+        "1-2"
+      ]
+    },
+    {
+      "term": "파스칼의 원리",
+      "definition": "밀폐 액체 압력의 균등 전달.",
+      "section_ids": [
+        "4-2"
+      ]
+    },
+    {
+      "term": "판스프링",
+      "definition": "강판을 겹친 스프링(트럭).",
+      "section_ids": [
+        "2-4"
+      ]
+    },
+    {
+      "term": "페이드",
+      "definition": "마찰면 과열로 제동력 저하.",
+      "section_ids": [
+        "4-4"
+      ]
+    },
+    {
+      "term": "페일세이프",
+      "definition": "고장 시 대체값·기본 기능으로 안전하게 동작.",
+      "section_ids": [
+        "6- 3",
+        "5-3",
+        "3-6",
+        "4-7"
+      ]
+    },
+    {
+      "term": "프라이밍 펌프",
+      "definition": "디젤 저압 라인 수동 공기빼기 펌프.",
+      "section_ids": [
+        "5-2"
+      ]
+    },
+    {
+      "term": "프로토콜",
+      "definition": "통신 규약.",
+      "section_ids": [
+        "10-1"
+      ]
+    },
+    {
+      "term": "피드백(폐회로) 제어",
+      "definition": "출력 결과를 센서로 다시 보정.",
+      "section_ids": [
+        "0-1",
+        "6-7"
+      ]
+    },
+    {
+      "term": "피스톤 실",
+      "definition": "캘리퍼 유압 유지·패드 간극 자동조정.",
+      "section_ids": [
+        "4-4"
+      ]
+    },
+    {
+      "term": "핀서모 센서",
+      "definition": "증발기 결빙 방지용 온도 센서.",
+      "section_ids": [
+        "8-5"
+      ]
+    },
+    {
+      "term": "핫필름",
+      "definition": "열막식 AFS 감지 소자.",
+      "section_ids": [
+        "6-3"
+      ]
+    },
+    {
+      "term": "휠 홉/트램프/와인드업",
+      "definition": "바퀴의 상하/좌우 흔들림/Y축 회전 진동.",
+      "section_ids": [
+        "2-1"
+      ]
+    },
+    {
+      "term": "히트펌프",
+      "definition": "냉방 사이클을 역으로 돌려 난방.",
+      "section_ids": [
+        "8-2"
+      ]
+    },
+    {
+      "term": "ABS",
+      "definition": "Anti-lock Brake System, 바퀴 잠김 방지.",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "ACV",
+      "definition": "Air Control Valve, 디젤 공기조절(스로틀) 밸브.",
+      "section_ids": [
+        "5-5"
+      ]
+    },
+    {
+      "term": "AFS/MAF",
+      "definition": "Air Flow Sensor, 공기유량센서.",
+      "section_ids": [
+        "6-3"
+      ]
+    },
+    {
+      "term": "AGCS",
+      "definition": "토각 능동 제어 현가.",
+      "section_ids": [
+        "2-6"
+      ]
+    },
+    {
+      "term": "APS/TPS",
+      "definition": "가속 페달/스로틀 위치 센서.",
+      "section_ids": [
+        "6-5"
+      ]
+    },
+    {
+      "term": "APT",
+      "definition": "냉매 압력 변환기(트리플 스위치 대체).",
+      "section_ids": [
+        "8-5"
+      ]
+    },
+    {
+      "term": "AQS",
+      "definition": "유해가스 감지 시 내기 전환 시스템.",
+      "section_ids": [
+        "8-5"
+      ]
+    },
+    {
+      "term": "ATF",
+      "definition": "자동변속기 오일.",
+      "section_ids": [
+        "1-4"
+      ]
+    },
+    {
+      "term": "ATS/WTS/FTS",
+      "definition": "흡기온/냉각수온/연료온 센서(NTC).",
+      "section_ids": [
+        "6-3",
+        "6-6",
+        "5-3"
+      ]
+    },
+    {
+      "term": "BCM/IBU",
+      "definition": "바디 제어 모듈/통합 바디 유닛.",
+      "section_ids": [
+        "9-5"
+      ]
+    },
+    {
+      "term": "BPS",
+      "definition": "Boost Pressure Sensor, 과급압 센서.",
+      "section_ids": [
+        "5-3"
+      ]
+    },
+    {
+      "term": "CAN",
+      "definition": "Controller Area Network(ISO 11898).",
+      "section_ids": [
+        "10-5"
+      ]
+    },
+    {
+      "term": "CCOT/TXV",
+      "definition": "오리피스 튜브식/팽창밸브식 냉방 사이클.",
+      "section_ids": [
+        "8-3"
+      ]
+    },
+    {
+      "term": "CKPS/CMPS",
+      "definition": "크랭크각/캠각 센서.",
+      "section_ids": [
+        "6-4"
+      ]
+    },
+    {
+      "term": "CRDI",
+      "definition": "커먼레일 디젤 직접분사.",
+      "section_ids": [
+        "5-2"
+      ]
+    },
+    {
+      "term": "CVVT/CVVL/CVVD",
+      "definition": "연속 가변 밸브 타이밍/양정/듀레이션.",
+      "section_ids": [
+        "6-11"
+      ]
+    },
+    {
+      "term": "DBC/HAC",
+      "definition": "경사로 저속 주행/밀림 방지.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "DCU",
+      "definition": "요소수 도징 컨트롤 유닛.",
+      "section_ids": [
+        "5-6"
+      ]
+    },
+    {
+      "term": "DLC",
+      "definition": "진단 단자(OBD-II 16핀).",
+      "section_ids": [
+        "7-6"
+      ]
+    },
+    {
+      "term": "DOC/DPF/LNT/SCR",
+      "definition": "디젤 산화촉매/매연필터/NOx 흡장촉매/선택적 환원촉매.",
+      "section_ids": [
+        "7-5"
+      ]
+    },
+    {
+      "term": "DOT",
+      "definition": "브레이크액 규격.",
+      "section_ids": [
+        "4-5"
+      ]
+    },
+    {
+      "term": "DTC",
+      "definition": "고장 코드.",
+      "section_ids": [
+        "7-6"
+      ]
+    },
+    {
+      "term": "EBD",
+      "definition": "전자식 제동력 분배.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "ECPS/MDPS",
+      "definition": "전자제어 유압식/전동식 동력 조향.",
+      "section_ids": [
+        "3-5",
+        "3-6"
+      ]
+    },
+    {
+      "term": "ECS",
+      "definition": "전자제어 현가장치.",
+      "section_ids": [
+        "2-6"
+      ]
+    },
+    {
+      "term": "ECV",
+      "definition": "가변 용량 압축기 전기식 용량제어밸브.",
+      "section_ids": [
+        "8-4"
+      ]
+    },
+    {
+      "term": "EGR",
+      "definition": "배기가스 재순환.",
+      "section_ids": [
+        "7-4"
+      ]
+    },
+    {
+      "term": "EMS/ECM",
+      "definition": "엔진 관리 시스템/엔진 제어 모듈.",
+      "section_ids": [
+        "6-2"
+      ]
+    },
+    {
+      "term": "EPB/DBF/DAR",
+      "definition": "전자식 주차 브레이크/비상 제동/출발 해제.",
+      "section_ids": [
+        "4-6"
+      ]
+    },
+    {
+      "term": "ESC(VDC)/TCS",
+      "definition": "차체 자세 제어/구동력 제어.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "ETC/ISA",
+      "definition": "전자 스로틀/공회전 조절 액추에이터.",
+      "section_ids": [
+        "6-5"
+      ]
+    },
+    {
+      "term": "EVAP/PCSV",
+      "definition": "증발가스 제어/퍼지 밸브.",
+      "section_ids": [
+        "7-4",
+        "6-11"
+      ]
+    },
+    {
+      "term": "FATC",
+      "definition": "전자동 온도 제어(자동 에어컨).",
+      "section_ids": [
+        "8-5"
+      ]
+    },
+    {
+      "term": "FTPS",
+      "definition": "연료탱크 압력센서.",
+      "section_ids": [
+        "6-8"
+      ]
+    },
+    {
+      "term": "GDI/MPI/TBI",
+      "definition": "직접분사/다점분사/스로틀보디 분사.",
+      "section_ids": [
+        "7-3"
+      ]
+    },
+    {
+      "term": "GWP/ODP",
+      "definition": "지구온난화지수/오존층파괴지수.",
+      "section_ids": [
+        "8-7"
+      ]
+    },
+    {
+      "term": "HCU/HECU",
+      "definition": "ABS 유압 유닛/ECU 일체형.",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "IMV/PRV",
+      "definition": "레일 입구/출구 압력조절밸브(NO형). / 에어컨 고압 안전밸브도 PRV.",
+      "section_ids": [
+        "5-2",
+        "8-4"
+      ]
+    },
+    {
+      "term": "IV/OV",
+      "definition": "ABS 인렛(NO)/아웃렛(NC) 밸브.",
+      "section_ids": [
+        "4-7"
+      ]
+    },
+    {
+      "term": "K-line/KWP2000",
+      "definition": "1선 진단·인증 통신(ISO 9141/14230).",
+      "section_ids": [
+        "10-4"
+      ]
+    },
+    {
+      "term": "K-OBD/OBD-II/MIL",
+      "definition": "한국형 OBD/국제 표준 OBD/고장 경고등.",
+      "section_ids": [
+        "7-6"
+      ]
+    },
+    {
+      "term": "LIN",
+      "definition": "1선 저속 하위 네트워크(20kbps).",
+      "section_ids": [
+        "10-6"
+      ]
+    },
+    {
+      "term": "MOST",
+      "definition": "광케이블 멀티미디어 통신(class D).",
+      "section_ids": [
+        "10-3"
+      ]
+    },
+    {
+      "term": "NTC/PTC",
+      "definition": "부/정 특성 서미스터.",
+      "section_ids": [
+        "6-6"
+      ]
+    },
+    {
+      "term": "OCV",
+      "definition": "CVVT 오일 컨트롤 밸브.",
+      "section_ids": [
+        "6-11"
+      ]
+    },
+    {
+      "term": "OWC",
+      "definition": "원웨이 클러치. §1-4 시험 포인트",
+      "section_ids": []
+    },
+    {
+      "term": "마지막 점검",
+      "definition": "시험장 들어가기 전 10문장 1. 14.7:1 = λ1, 농후는 CO·HC, 약간 희박은 NOx. 2. AFS는 질량 직접, MAP은 압력+회전수 간접. CKPS 6°, CMPS 실린더 판별. 3. 노킹 → 지각. NTC는 온도↑ 저항↓. 4. 레일 압력조절밸브는 NO형: 입구 열면↑, 출구 닫으면↑. DPF 재생 600℃. 5. EGR = NOx↓, PCV = 블로바이, 캐니스터·PCSV = 증발가스. SCR = 요소수 → NH₃. 6. 캐리어 입력 증속·출력 감속·고정 역전. 스톨 5초, 타임래그 1.2/1.6초. 7. 스프링 위 4개·아래 3개 진동. ECS 안티스쿼트=TPS, 안티다이브=브레이크. 8. 핸들 유격 12.5%, 토인=타이로드, 언더→안쪽 뒤, 오버→바깥 앞 제동. 9. ABS: 감압 IV닫·OV열, 유지 둘 다 닫힘. 제동 검사 50·50·20·8·20. 10. CAN 우성 0·ID 작을수록 우선, C-CAN 3.5/1.5V, 종단 60Ω 정상·120Ω 단선·0Ω 단락.",
+      "section_ids": []
+    },
+    {
+      "term": "PBA(BAS)",
+      "definition": "긴급 제동 보조.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "PCV",
+      "definition": "블로바이 가스 환기 밸브.",
+      "section_ids": [
+        "7-4"
+      ]
+    },
+    {
+      "term": "PM/NOx 센서",
+      "definition": "DPF 후단 PM 감지/SCR용 NOx 감지(CAN 출력).",
+      "section_ids": [
+        "5-3"
+      ]
+    },
+    {
+      "term": "RPS",
+      "definition": "레일 압력 센서.",
+      "section_ids": [
+        "5-2"
+      ]
+    },
+    {
+      "term": "SLS",
+      "definition": "직진 제동 쏠림 방지.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "SMK/TPMS/WE",
+      "definition": "스마트키/타이어 공기압 경보/휠 센서.",
+      "section_ids": [
+        "9- 5"
+      ]
+    },
+    {
+      "term": "TCU",
+      "definition": "변속기 제어 유닛.",
+      "section_ids": [
+        "1-5"
+      ]
+    },
+    {
+      "term": "TWC",
+      "definition": "삼원촉매.",
+      "section_ids": [
+        "7-5"
+      ]
+    },
+    {
+      "term": "VGT",
+      "definition": "가변 형상 터보차저.",
+      "section_ids": [
+        "5-5"
+      ]
+    },
+    {
+      "term": "VICS",
+      "definition": "가변 흡기 시스템.",
+      "section_ids": [
+        "6-11"
+      ]
+    },
+    {
+      "term": "VSM",
+      "definition": "ESC·MDPS 협조 제어.",
+      "section_ids": [
+        "4-8"
+      ]
+    },
+    {
+      "term": "VSS",
+      "definition": "차속 센서.",
+      "section_ids": [
+        "6-8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+/* Custom styles for 자동차정비산업기사 CBT · 이론 통합 학습 */
+:root {
+  --font-sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Blank quiz cloze pill */
+.cloze-blank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.5rem;
+  padding: 0.15rem 0.6rem;
+  margin: 0 0.15rem;
+  border-radius: 0.375rem;
+  background-color: #e2e8f0;
+  color: transparent;
+  border: 1px dashed #64748b;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.15s ease;
+  font-weight: 600;
+}
+
+.cloze-blank:hover {
+  background-color: #cbd5e1;
+}
+
+.cloze-blank.revealed {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #93c5fd;
+  user-select: text;
+}
+
+/* Slide-over drawer transition */
+.drawer-backdrop {
+  transition: opacity 0.2s ease;
+}
+
+.drawer-panel {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 이론 크게 보기: 화면 왼쪽에서 열린다 */
+.drawer-panel--left {
+  transform: translateX(-100%);
+}
+
+.drawer-panel--left.is-open {
+  transform: translateX(0);
+}
+
+/* Mobile bottom safe padding */
+.safe-pb {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}

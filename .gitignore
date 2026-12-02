@@ -1,0 +1,8 @@
+.venv/
+*.pdf
+!book.pdf
+.DS_Store
+data/sample_*.json
+.web_server.pid
+.web_server.log
+node_modules/
